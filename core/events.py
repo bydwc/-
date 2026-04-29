@@ -80,7 +80,7 @@ class EventHandler:
 
             from PySide6.QtGui import QIcon
 
-            self.setWindowIcon(QIcon("素材/favicon (2).ico"))
+            self.setWindowIcon(QIcon("素材/favicon.ico"))
         except Exception:
             pass
 

@@ -85,7 +85,7 @@ class TitleBar(QWidget):
 
         # 窗口图标
         self.icon_label = QLabel()
-        self.icon_label.setPixmap(QIcon("素材/favicon (2).ico").pixmap(QSize(24, 24)))
+        self.icon_label.setPixmap(QIcon("素材/favicon.ico").pixmap(QSize(24, 24)))
         layout.addWidget(self.icon_label)
 
         # 窗口标题
